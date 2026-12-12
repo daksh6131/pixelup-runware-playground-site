@@ -1,0 +1,27 @@
+1:"$Sreact.fragment"
+2:"/pixelup-runware-playground-site/_next/static/chunks/3e3s04bsn3ait.js"
+3:I[99460,["$2"],"default"]
+4:I[36425,["$2"],"default"]
+5:"/pixelup-runware-playground-site/_next/static/chunks/1i02mc7zqb9xe.js"
+6:"RunwareRedirectClient"
+7:I[67377,["$2","$5"],"$6"]
+c:I[14605,["$2"],"OutletBoundary"]
+d:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[14605,["$2"],"$10"]
+12:"MetadataBoundary"
+13:I[14605,["$2"],"$12"]
+14:I[58949,["$2"],"IconMark"]
+:HL["/pixelup-runware-playground-site/_next/static/chunks/08_mo9qzkwu6j.css","style"]
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":["$Lb",null,["$","$Lc",null,{"children":["$","$d",null,{"name":"Next.MetadataOutlet","children":"$@e"}]}]]}],"p":"$@f","v":null,"s":"$9"}}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/pixelup-runware-playground-site/_next/static/chunks/08_mo9qzkwu6j.css","precedence":"next"}],["$","script","script-0",{"src":"/pixelup-runware-playground-site/_next/static/chunks/3e3s04bsn3ait.js","async":true}]],["$","html",null,{"lang":"en","className":"_2XM0wG_variable jailDG_variable GqvOVq_variable","data-scroll-behavior":"smooth","children":["$","body",null,{"className":"flex min-h-screen flex-col bg-background font-sans text-foreground antialiased","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[["$","$L7",null,{}],[]]}]}]}]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L11",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, user-scalable=yes"}]]}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"PIXELUP <> Runware Playground"}],["$","meta","1",{"name":"robots","content":"noindex, nofollow"}],["$","link","2",{"rel":"icon","href":"https://website.runware.ai/favicon.ico","sizes":"any"}],["$","link","3",{"rel":"icon","href":"https://website.runware.ai/favicon.svg","type":"image/svg+xml"}],["$","$L14","4",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@15","v":null,"s":"$9"}},"a":"$@16","u":"$@17","b":"meTc0Sd3BfaWw-AvUxA0x"}
+b:E{"digest":"NEXT_REDIRECT;replace;/sonic-pods;307;"}
+e:null
+9:300
+17:true
+9:C
+16:0
+8:"$undefined"
+15:"$undefined"
+f:"$undefined"
