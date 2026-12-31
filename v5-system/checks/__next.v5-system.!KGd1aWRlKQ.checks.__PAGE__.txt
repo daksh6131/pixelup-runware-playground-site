@@ -1,0 +1,48 @@
+4:"$Sreact.fragment"
+5:"/pixelup-runware-playground-site/_next/static/chunks/3av3vjk3puyse.js"
+6:I[99460,["$5"],"default"]
+7:I[36425,["$5"],"default"]
+c:"/pixelup-runware-playground-site/_next/static/chunks/0xn5uzrfbt4s-.js"
+d:"/pixelup-runware-playground-site/_next/static/chunks/2guzarcdld0d0.js"
+e:"/pixelup-runware-playground-site/_next/static/chunks/3nd9udzqe2ts0.js"
+f:"/pixelup-runware-playground-site/_next/static/chunks/1zmwdnugy3s9s.js"
+10:"/pixelup-runware-playground-site/_next/static/chunks/3z0d1j028tuzx.js"
+11:"/pixelup-runware-playground-site/_next/static/chunks/098i4imc02qvt.js"
+12:"/pixelup-runware-playground-site/_next/static/chunks/1t-9gtk0xbv9_.js"
+13:I[62612,["$5","$c","$d","$e","$f","$10","$11","$12"],"PageBarClient"]
+14:I[62612,["$5","$c","$d","$e","$f","$10","$11","$12"],"PageGoLink"]
+15:I[14456,["$5","$c","$d","$e","$f","$10","$11","$12"],"ChecklistClient"]
+16:I[39447,["$5","$c","$d","$e","$f","$10","$11","$12"],"CopyNameClient"]
+21:"ViewportBoundary"
+22:I[14605,["$5"],"$21"]
+23:"MetadataBoundary"
+24:I[14605,["$5"],"$23"]
+25:"$Sreact.suspense"
+26:I[58949,["$5"],"IconMark"]
+9:X
+9:C
+a:X
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$4","c",{"children":[[[["$","$L13",null,{"group":"Start","title":"Checks","contents":[{"id":"checks","label":"By eye"},{"id":"commands","label":"By command"}],"link":{"href":"/v5-system/sandbox/copy","label":"Check Some Copy"}}],["$","header",null,{"className":"s1PlJW_head","children":[["$","h1",null,{"className":"s1PlJW_title","children":"Checks"}],["$","p",null,{"className":"s1PlJW_lead","children":"What to look at yourself, and what the code looks at for you."}],["$","div",null,{"className":"s1PlJW_contents","children":[[["$","a","checks",{"href":"#checks","children":"By eye"}],["$","a","commands",{"href":"#commands","children":"By command"}]],["$","$L14",null,{"href":"/v5-system/sandbox/copy","label":"Check Some Copy"}]]}]]}]],["$","section",null,{"id":"checks","aria-labelledby":"checks-heading","className":"s1PlJW_section iFtASa_anchor","children":[["$","div",null,{"className":"s1PlJW_name","children":[["$","h2",null,{"id":"checks-heading","children":"By eye"}],["$","div",null,{"className":"s1PlJW_noteRow","children":[["$","p",null,{"className":"s1PlJW_note","children":"Look at the page at 1920, 1440, 1024, 820 and 390px wide, and tick these off. Your ticks stay in this browser."}],null]}]]}],["$","div",null,{"className":"s1PlJW_body","children":["$","$L15",null,{"groups":[{"title":"Layout","topic":"layout","items":["Every heading, its copy and its link start on one left edge, the same edge in every section.","Every other column starts on a half, a third or a quarter of the page. Measure the ones you are not sure of.","Panels sit 8px apart everywhere, with no hairline or extra space between sections.","Cards in a row are the same height, with their icons and titles lined up."]},{"title":"Surfaces","topic":"surfaces","items":["No more than three all-dark sections in a row, and no two touching light sections on the same surface."]},{"title":"Headings","topic":"headings","items":["One h1, in the hero. Every section has an h2, or a label for screen readers.","Each heading has one stencil emphasis at most, and it breaks where you meant it to."]},{"title":"Buttons","topic":"buttons","items":["Each section has one jump button at most."]},{"title":"In the browser","items":["Nothing scrolls sideways, and no text is cut off or sits on a busy part of a picture.","Every link and button can be reached with the keyboard and shows a focus outline.","With reduced motion on, the page holds still and nothing is missing.","The browser console shows no errors."]}]}]}]]}],["$","section",null,{"id":"commands","aria-labelledby":"commands-heading","className":"s1PlJW_section iFtASa_anchor","children":[["$","div",null,{"className":"s1PlJW_name","children":[["$","h2",null,{"id":"commands-heading","children":"By command"}],["$","div",null,{"className":"s1PlJW_noteRow","children":[["$","p",null,{"className":"s1PlJW_note","children":"Commit first, because the copy check reads committed files only. Press a command to copy it, and put your page's folder in place of <slug>."}],null]}]]}],["$","div",null,{"className":"s1PlJW_body","children":["$","ol",null,{"children":[["$","li","pnpm exec prettier --check \"src/app/(website)/<slug>\"",{"className":"grid gap-x-(--p-l) gap-y-1.5 sm:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] border-t border-rw-neutral-80 py-4 first:border-t-0 first:pt-0 last:pb-0","children":[["$","p",null,{"className":"font-sans text-(length:--t-body) leading-[1.4] text-rw-neutral-5","children":"Formatting"}],["$","$L16",null,{"name":"pnpm exec prettier --check \"src/app/(website)/<slug>\"","className":"text-rw-neutral-30"}]]}],["$","li","pnpm exec eslint --max-warnings 0 \"src/app/(website)/<slug>\"",{"className":"grid gap-x-(--p-l) gap-y-1.5 sm:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] border-t border-rw-neutral-80 py-4 first:border-t-0 first:pt-0 last:pb-0","children":["$L17","$L18"]}],"$L19","$L1a","$L1b"]}]}]]}],"$L1c"],["$L1d","$L1e"],"$L1f"]}],"p":"$@20","v":null,"s":"$a"}}]]
+3:[["children",{"s":"checks","h":64,"d":{"r":["$","$4","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@8","v":"$9","s":"$a"},"c":"$Qb"}]]
+2:[["children",{"s":"(guide)","h":32,"c":"$Q3"}]]
+1:[["children",{"s":"v5-system","h":96,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$4","h",{"children":[null,["$","$L22",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, user-scalable=yes"}]]}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$25",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Checks | v5 system"}],["$","meta","1",{"name":"robots","content":"noindex, nofollow"}],["$","link","2",{"rel":"icon","href":"https://website.runware.ai/favicon.ico","sizes":"any"}],["$","link","3",{"rel":"icon","href":"https://website.runware.ai/favicon.svg","type":"image/svg+xml"}],["$","$L26","4",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@27","v":null,"s":"$a"}},"a":"$@28","u":"$@29","b":"9SYBbgdpViAAk1v4HNMIk"}
+2a:I[98623,["$5","$c","$d","$e","$f","$10","$11","$12"],""]
+2b:I[14605,["$5"],"OutletBoundary"]
+17:["$","p",null,{"className":"font-sans text-(length:--t-body) leading-[1.4] text-rw-neutral-5","children":"Lint"}]
+18:["$","$L16",null,{"name":"pnpm exec eslint --max-warnings 0 \"src/app/(website)/<slug>\"","className":"text-rw-neutral-30"}]
+19:["$","li","pnpm exec tsc --noEmit -p tsconfig.section-pr.json",{"className":"grid gap-x-(--p-l) gap-y-1.5 sm:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] border-t border-rw-neutral-80 py-4 first:border-t-0 first:pt-0 last:pb-0","children":[["$","p",null,{"className":"font-sans text-(length:--t-body) leading-[1.4] text-rw-neutral-5","children":"Types"}],["$","$L16",null,{"name":"pnpm exec tsc --noEmit -p tsconfig.section-pr.json","className":"text-rw-neutral-30"}]]}]
+1a:["$","li","pnpm check:copy",{"className":"grid gap-x-(--p-l) gap-y-1.5 sm:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] border-t border-rw-neutral-80 py-4 first:border-t-0 first:pt-0 last:pb-0","children":[["$","p",null,{"className":"font-sans text-(length:--t-body) leading-[1.4] text-rw-neutral-5","children":"Copy"}],["$","$L16",null,{"name":"pnpm check:copy","className":"text-rw-neutral-30"}]]}]
+1b:["$","li","pnpm check:section-pr --base origin/dev",{"className":"grid gap-x-(--p-l) gap-y-1.5 sm:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] border-t border-rw-neutral-80 py-4 first:border-t-0 first:pt-0 last:pb-0","children":[["$","p",null,{"className":"font-sans text-(length:--t-body) leading-[1.4] text-rw-neutral-5","children":"Everything a section PR runs"}],["$","$L16",null,{"name":"pnpm check:section-pr --base origin/dev","className":"text-rw-neutral-30"}]]}]
+1c:["$","nav",null,{"aria-label":"Previous and next","className":"s1PlJW_pager","children":[["$","$L2a",null,{"href":"/v5-system/new-page","rel":"prev","className":"s1PlJW_turn","children":[["$","span",null,{"children":"Previous"}],["$","span",null,{"children":"New page"}]]}],["$","$L2a",null,{"href":"/v5-system/logo","rel":"next","className":"s1PlJW_turn","children":[["$","span",null,{"children":"Next"}],["$","span",null,{"children":"Logo"}]]}]]}]
+1d:["$","script","script-0",{"src":"/pixelup-runware-playground-site/_next/static/chunks/098i4imc02qvt.js","async":true}]
+1e:["$","script","script-1",{"src":"/pixelup-runware-playground-site/_next/static/chunks/1t-9gtk0xbv9_.js","async":true}]
+1f:["$","$L2b",null,{"children":["$","$25",null,{"name":"Next.MetadataOutlet","children":"$@2c"}]}]
+29:true
+a:300
+2c:null
+a:C
+28:0
+8:"$undefined"
+27:"$undefined"
+20:"$undefined"

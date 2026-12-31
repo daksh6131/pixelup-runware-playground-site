@@ -1,0 +1,97 @@
+4:"$Sreact.fragment"
+5:"/pixelup-runware-playground-site/_next/static/chunks/3av3vjk3puyse.js"
+6:I[99460,["$5"],"default"]
+7:I[36425,["$5"],"default"]
+e:"/pixelup-runware-playground-site/_next/static/chunks/0xn5uzrfbt4s-.js"
+f:"/pixelup-runware-playground-site/_next/static/chunks/2guzarcdld0d0.js"
+10:"/pixelup-runware-playground-site/_next/static/chunks/3nd9udzqe2ts0.js"
+11:"/pixelup-runware-playground-site/_next/static/chunks/1zmwdnugy3s9s.js"
+12:"/pixelup-runware-playground-site/_next/static/chunks/3z0d1j028tuzx.js"
+13:"/pixelup-runware-playground-site/_next/static/chunks/1jeu9xgps4w2f.js"
+14:"/pixelup-runware-playground-site/_next/static/chunks/0s554sgdu5eov.js"
+15:"/pixelup-runware-playground-site/_next/static/chunks/1t-9gtk0xbv9_.js"
+16:I[62612,["$5","$e","$f","$10","$11","$12","$13","$14","$15"],"PageBarClient"]
+17:I[62612,["$5","$e","$f","$10","$11","$12","$13","$14","$15"],"PageGoLink"]
+18:"SectionViewerClient"
+19:I[96280,["$5","$e","$f","$10","$11","$12","$13","$14","$15"],"$18"]
+23:"ViewportBoundary"
+24:I[14605,["$5"],"$23"]
+25:"MetadataBoundary"
+26:I[14605,["$5"],"$25"]
+27:"$Sreact.suspense"
+28:I[58949,["$5"],"IconMark"]
+9:X
+9:C
+a:X
+1a:T638,import {
+  V5Band,
+  V5Heading,
+  V5JumpLink,
+} from "@/app/(website)/_components/V5/V5Kit";
+import {
+  V5_COLUMNS,
+  V5_PAD,
+  V5_SURFACE,
+} from "@/app/(website)/_components/V5/v5Tokens";
+import { cn } from "@/lib/utils";
+import { APP_ROUTES } from "@/routes/constants";
+
+export function QuoteSection() {
+  return (
+    <V5Band
+      labelledBy="quote-heading"
+      surface="paper"
+      className={cn("flex flex-col lg:min-h-168", V5_PAD, "lg:py-(--p-xl)")}
+    >
+      <div className={cn("grid grow gap-y-10", V5_COLUMNS)}>
+        <V5Heading
+          id="quote-heading"
+          size="h2"
+          surface="paper"
+          text="From our customers."
+        />
+        <figure className="flex flex-col items-start">
+          <blockquote className="font-heading text-[clamp(1.5rem,2.4vw,2.5rem)] leading-[1.2] font-normal tracking-[-0.01em]">
+            “The customer&apos;s own words, exactly as they gave them, kept to
+            two or three sentences.”
+          </blockquote>
+          <div className="mt-8 flex grow flex-col items-start justify-between gap-12">
+            <figcaption className="flex flex-col gap-0.5 font-sans text-(length:--t-body)">
+              <span className="font-medium">Their name</span>
+              <span className={V5_SURFACE.paper.muted}>
+                Their role, their company
+              </span>
+            </figcaption>
+            <V5JumpLink
+              href={APP_ROUTES.CASE_STUDIES.STUDY("nightcafe")}
+              label="Read the Story"
+            />
+          </div>
+        </figure>
+      </div>
+    </V5Band>
+  );
+}d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$4","c",{"children":[[[["$","$L16",null,{"group":"Sections","title":"Quote","contents":[{"id":"preview","label":"Preview and code"},{"id":"notes","label":"Notes"}],"link":{"href":"/v5-system/sandbox/page","label":"Build a Page"}}],["$","header",null,{"className":"s1PlJW_head","children":[["$","h1",null,{"className":"s1PlJW_title","children":"Quote"}],["$","p",null,{"className":"s1PlJW_lead","children":"A customer's words on paper, with who said them and the story behind them."}],["$","div",null,{"className":"s1PlJW_contents","children":[[["$","a","preview",{"href":"#preview","children":"Preview and code"}],["$","a","notes",{"href":"#notes","children":"Notes"}]],["$","$L17",null,{"href":"/v5-system/sandbox/page","label":"Build a Page"}]]}]]}]],["$","section",null,{"id":"preview","aria-labelledby":"preview-heading","className":"s1PlJW_section s1PlJW_isWide iFtASa_anchor","children":[["$","div",null,{"className":"s1PlJW_name","children":[["$","h2",null,{"id":"preview-heading","children":"Preview and code"}],["$","div",null,{"className":"s1PlJW_noteRow","children":[["$","p",null,{"className":"s1PlJW_note","children":"The section on a page of its own, at a screen's width, drawn to fit."}],null]}]]}],["$","div",null,{"className":"s1PlJW_body","children":["$","$L19","quote",{"slug":"quote","name":"QuoteSection","title":"Quote.","code":"$1a"}]}]]}],["$","section",null,{"id":"notes","aria-labelledby":"notes-heading","className":"s1PlJW_section iFtASa_anchor","children":[["$","div",null,{"className":"s1PlJW_name","children":[["$","h2",null,{"id":"notes-heading","children":"Notes"}],null]}],["$","div",null,{"className":"s1PlJW_body","children":["$","ul",null,{"className":"iFtASa_anchor grid gap-x-(--p-l) min-[1800px]:grid-cols-2","children":[["$","li","Use a quote only as it was given, with a name, a role and a company.",{"className":"border-t border-rw-neutral-80 py-4 first:border-t-0 first:pt-0 last:pb-0 min-[1800px]:nth-2:border-t-0 min-[1800px]:nth-2:pt-0 min-[1800px]:nth-last-2:odd:pb-0 font-sans text-(length:--t-body) leading-[1.4]","children":"Use a quote only as it was given, with a name, a role and a company."}],"$L1b","$L1c"]}]}]]}],"$L1d"],["$L1e","$L1f","$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$a"}}]]
+b:[["children",{"s":{"n":"section","t":"d","k":"quote","s":[]},"h":65632,"d":{"r":["$","$4","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@c","v":"$9","s":"$a"},"c":"$Qd"}]]
+3:[["children",{"s":"sections","h":131136,"d":{"r":["$","$4","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@8","v":"$9","s":"$a"},"c":"$Qb"}]]
+2:[["children",{"s":"(guide)","h":131104,"c":"$Q3"}]]
+1:[["children",{"s":"v5-system","h":131168,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":131152,"c":"$Q1"},"h":{"r":["$","$4","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, user-scalable=yes"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Quote section | v5 system"}],["$","meta","1",{"name":"robots","content":"noindex, nofollow"}],["$","link","2",{"rel":"icon","href":"https://website.runware.ai/favicon.ico","sizes":"any"}],["$","link","3",{"rel":"icon","href":"https://website.runware.ai/favicon.svg","type":"image/svg+xml"}],["$","$L28","4",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@29","v":null,"s":"$a"}},"a":"$@2a","u":"$@2b","b":"9SYBbgdpViAAk1v4HNMIk"}
+2c:I[98623,["$5","$e","$f","$10","$11","$12","$13","$14","$15"],""]
+2d:I[14605,["$5"],"OutletBoundary"]
+1b:["$","li","Coxx at a regular weight, so it doesn't compete with the heading.",{"className":"border-t border-rw-neutral-80 py-4 first:border-t-0 first:pt-0 last:pb-0 min-[1800px]:nth-2:border-t-0 min-[1800px]:nth-2:pt-0 min-[1800px]:nth-last-2:odd:pb-0 font-sans text-(length:--t-body) leading-[1.4]","children":"Coxx at a regular weight, so it doesn't compete with the heading."}]
+1c:["$","li","After you paste it, rename it, then replace its copy, ids, icons and links.",{"className":"border-t border-rw-neutral-80 py-4 first:border-t-0 first:pt-0 last:pb-0 min-[1800px]:nth-2:border-t-0 min-[1800px]:nth-2:pt-0 min-[1800px]:nth-last-2:odd:pb-0 font-sans text-(length:--t-body) leading-[1.4]","children":"After you paste it, rename it, then replace its copy, ids, icons and links."}]
+1d:["$","nav",null,{"aria-label":"Previous and next","className":"s1PlJW_pager","children":[["$","$L2c",null,{"href":"/v5-system/sections/figures","rel":"prev","className":"s1PlJW_turn","children":[["$","span",null,{"children":"Previous"}],["$","span",null,{"children":"Figures"}]]}],["$","$L2c",null,{"href":"/v5-system/sections/faqs","rel":"next","className":"s1PlJW_turn","children":[["$","span",null,{"children":"Next"}],["$","span",null,{"children":"FAQs"}]]}]]}]
+1e:["$","script","script-0",{"src":"/pixelup-runware-playground-site/_next/static/chunks/1jeu9xgps4w2f.js","async":true}]
+1f:["$","script","script-1",{"src":"/pixelup-runware-playground-site/_next/static/chunks/0s554sgdu5eov.js","async":true}]
+20:["$","script","script-2",{"src":"/pixelup-runware-playground-site/_next/static/chunks/1t-9gtk0xbv9_.js","async":true}]
+21:["$","$L2d",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@2e"}]}]
+2b:true
+a:300
+2e:null
+a:C
+2a:0
+c:"$undefined"
+8:"$undefined"
+29:"$undefined"
+22:"$undefined"

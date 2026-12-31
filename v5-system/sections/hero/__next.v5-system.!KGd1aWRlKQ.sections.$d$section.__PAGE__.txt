@@ -1,0 +1,132 @@
+4:"$Sreact.fragment"
+5:"/pixelup-runware-playground-site/_next/static/chunks/3av3vjk3puyse.js"
+6:I[99460,["$5"],"default"]
+7:I[36425,["$5"],"default"]
+e:"/pixelup-runware-playground-site/_next/static/chunks/0xn5uzrfbt4s-.js"
+f:"/pixelup-runware-playground-site/_next/static/chunks/2guzarcdld0d0.js"
+10:"/pixelup-runware-playground-site/_next/static/chunks/3nd9udzqe2ts0.js"
+11:"/pixelup-runware-playground-site/_next/static/chunks/1zmwdnugy3s9s.js"
+12:"/pixelup-runware-playground-site/_next/static/chunks/3z0d1j028tuzx.js"
+13:"/pixelup-runware-playground-site/_next/static/chunks/1jeu9xgps4w2f.js"
+14:"/pixelup-runware-playground-site/_next/static/chunks/0s554sgdu5eov.js"
+15:"/pixelup-runware-playground-site/_next/static/chunks/1t-9gtk0xbv9_.js"
+16:I[62612,["$5","$e","$f","$10","$11","$12","$13","$14","$15"],"PageBarClient"]
+17:I[62612,["$5","$e","$f","$10","$11","$12","$13","$14","$15"],"PageGoLink"]
+18:"SectionViewerClient"
+19:I[96280,["$5","$e","$f","$10","$11","$12","$13","$14","$15"],"$18"]
+22:"ViewportBoundary"
+23:I[14605,["$5"],"$22"]
+24:"MetadataBoundary"
+25:I[14605,["$5"],"$24"]
+26:"$Sreact.suspense"
+27:I[58949,["$5"],"IconMark"]
+9:X
+9:C
+a:X
+1a:Tb4b,import {
+  V5Heading,
+  V5Intro,
+  V5JumpLink,
+  V5TextLink,
+} from "@/app/(website)/_components/V5/V5Kit";
+import {
+  V5HeroRing,
+  V5_HERO_RING_HEAD,
+} from "@/app/(website)/_components/V5/V5Ring";
+import heroStyles from "@/app/(website)/sonic-pods/_components/Flow/PodFlowHero.module.css";
+import { PodFlowHeroClient } from "@/app/(website)/sonic-pods/_components/Flow/PodFlowHeroClient";
+import kitStyles from "@/app/(website)/sonic-pods/_components/PodKit/PodKit.module.css";
+import {
+  PodRwIcon,
+  type TPodIconName,
+} from "@/app/(website)/sonic-pods/_components/PodKit/PodRwIcon";
+import { cn } from "@/lib/utils";
+import { APP_ROUTES } from "@/routes/constants";
+
+const POINTS: { icon: TPodIconName; title: string; copy: string }[] = [
+  { icon: "models", title: "First point", copy: "What it gives the reader." },
+  {
+    icon: "autoscale",
+    title: "Second point",
+    copy: "One short sentence each.",
+  },
+  { icon: "compute", title: "Third point", copy: "Say it in plain words." },
+  { icon: "region", title: "Fourth point", copy: "End on the strongest one." },
+];
+
+export function HeroSection() {
+  return (
+    <PodFlowHeroClient labelledBy="hero-heading" film={<V5HeroRing />}>
+      <div className={cn(heroStyles.heroHead, V5_HERO_RING_HEAD)}>
+        <div className="flex flex-col gap-4">
+          <V5Heading
+            as="h1"
+            id="hero-heading"
+            size="display"
+            text="The page's claim in one line."
+            open="in one line."
+            isOpenAccent
+            className="max-w-[8em]"
+          />
+          <V5Intro className="max-w-[30em]">
+            One or two sentences that say what it is and who it is for.
+          </V5Intro>
+        </div>
+        <div className="flex flex-wrap items-center gap-x-8 gap-y-4">
+          <V5JumpLink href={APP_ROUTES.CONTACT_SALES} label="Main Action" />
+          <V5TextLink href={APP_ROUTES.PLATFORM} label="Second action" />
+        </div>
+      </div>
+      <ul className={heroStyles.heroClaims}>
+        {POINTS.map((point) => (
+          <li
+            key={point.title}
+            className={cn(heroStyles.heroClaim, kitStyles.iconHost)}
+          >
+            <span className={heroStyles.claimMark}>
+              <PodRwIcon name={point.icon} color="green" />
+            </span>
+            <h2
+              className={cn(
+                heroStyles.claimTitle,
+                "font-heading text-(length:--t-h3) leading-[1.15] font-medium tracking-[-0.015em] text-rw-neutral-5"
+              )}
+            >
+              {point.title}
+            </h2>
+            <p
+              className={cn(
+                heroStyles.claimCopy,
+                "font-sans text-(length:--t-body) leading-[1.3] text-rw-neutral-30"
+              )}
+            >
+              {point.copy}
+            </p>
+          </li>
+        ))}
+      </ul>
+    </PodFlowHeroClient>
+  );
+}d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$4","c",{"children":[[[["$","$L16",null,{"group":"Sections","title":"Hero","contents":[{"id":"preview","label":"Preview and code"},{"id":"notes","label":"Notes"}],"link":{"href":"/v5-system/sandbox/page","label":"Build a Page"}}],["$","header",null,{"className":"s1PlJW_head","children":[["$","h1",null,{"className":"s1PlJW_title","children":"Hero"}],["$","p",null,{"className":"s1PlJW_lead","children":"The page's claim over one panel that fills the first screen, with four points along its foot."}],["$","div",null,{"className":"s1PlJW_contents","children":[[["$","a","preview",{"href":"#preview","children":"Preview and code"}],["$","a","notes",{"href":"#notes","children":"Notes"}]],["$","$L17",null,{"href":"/v5-system/sandbox/page","label":"Build a Page"}]]}]]}]],["$","section",null,{"id":"preview","aria-labelledby":"preview-heading","className":"s1PlJW_section s1PlJW_isWide iFtASa_anchor","children":[["$","div",null,{"className":"s1PlJW_name","children":[["$","h2",null,{"id":"preview-heading","children":"Preview and code"}],["$","div",null,{"className":"s1PlJW_noteRow","children":[["$","p",null,{"className":"s1PlJW_note","children":"The section on a page of its own, at a screen's width, drawn to fit."}],null]}]]}],["$","div",null,{"className":"s1PlJW_body","children":["$","$L19","hero",{"slug":"hero","name":"HeroSection","title":"Hero.","code":"$1a"}]}]]}],"$L1b","$L1c"],["$L1d","$L1e","$L1f"],"$L20"]}],"p":"$@21","v":null,"s":"$a"}}]]
+b:[["children",{"s":{"n":"section","t":"d","k":"hero","s":[]},"h":65632,"d":{"r":["$","$4","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@c","v":"$9","s":"$a"},"c":"$Qd"}]]
+3:[["children",{"s":"sections","h":131136,"d":{"r":["$","$4","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@8","v":"$9","s":"$a"},"c":"$Qb"}]]
+2:[["children",{"s":"(guide)","h":131104,"c":"$Q3"}]]
+1:[["children",{"s":"v5-system","h":131168,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":131152,"c":"$Q1"},"h":{"r":["$","$4","h",{"children":[null,["$","$L23",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, user-scalable=yes"}]]}],["$","$L25",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$26",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Hero section | v5 system"}],["$","meta","1",{"name":"robots","content":"noindex, nofollow"}],["$","link","2",{"rel":"icon","href":"https://website.runware.ai/favicon.ico","sizes":"any"}],["$","link","3",{"rel":"icon","href":"https://website.runware.ai/favicon.svg","type":"image/svg+xml"}],["$","$L27","4",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@28","v":null,"s":"$a"}},"a":"$@29","u":"$@2a","b":"9SYBbgdpViAAk1v4HNMIk"}
+2b:I[98623,["$5","$e","$f","$10","$11","$12","$13","$14","$15"],""]
+2c:I[14605,["$5"],"OutletBoundary"]
+1b:["$","section",null,{"id":"notes","aria-labelledby":"notes-heading","className":"s1PlJW_section iFtASa_anchor","children":[["$","div",null,{"className":"s1PlJW_name","children":[["$","h2",null,{"id":"notes-heading","children":"Notes"}],null]}],["$","div",null,{"className":"s1PlJW_body","children":["$","ul",null,{"className":"iFtASa_anchor grid gap-x-(--p-l) min-[1800px]:grid-cols-2","children":[["$","li","Always four points. The layout has four columns.",{"className":"border-t border-rw-neutral-80 py-4 first:border-t-0 first:pt-0 last:pb-0 min-[1800px]:nth-2:border-t-0 min-[1800px]:nth-2:pt-0 min-[1800px]:nth-last-2:odd:pb-0 font-sans text-(length:--t-body) leading-[1.4]","children":"Always four points. The layout has four columns."}],["$","li","The right half holds a still, the live ring or a photo. The left half stays dark.",{"className":"border-t border-rw-neutral-80 py-4 first:border-t-0 first:pt-0 last:pb-0 min-[1800px]:nth-2:border-t-0 min-[1800px]:nth-2:pt-0 min-[1800px]:nth-last-2:odd:pb-0 font-sans text-(length:--t-body) leading-[1.4]","children":"The right half holds a still, the live ring or a photo. The left half stays dark."}],["$","li","After you paste it, rename it, then replace its copy, ids, icons and links.",{"className":"border-t border-rw-neutral-80 py-4 first:border-t-0 first:pt-0 last:pb-0 min-[1800px]:nth-2:border-t-0 min-[1800px]:nth-2:pt-0 min-[1800px]:nth-last-2:odd:pb-0 font-sans text-(length:--t-body) leading-[1.4]","children":"After you paste it, rename it, then replace its copy, ids, icons and links."}]]}]}]]}]
+1c:["$","nav",null,{"aria-label":"Previous and next","className":"s1PlJW_pager","children":[["$","$L2b",null,{"href":"/v5-system/sections","rel":"prev","className":"s1PlJW_turn","children":[["$","span",null,{"children":"Previous"}],["$","span",null,{"children":"All sections"}]]}],["$","$L2b",null,{"href":"/v5-system/sections/split","rel":"next","className":"s1PlJW_turn","children":[["$","span",null,{"children":"Next"}],["$","span",null,{"children":"Split"}]]}]]}]
+1d:["$","script","script-0",{"src":"/pixelup-runware-playground-site/_next/static/chunks/1jeu9xgps4w2f.js","async":true}]
+1e:["$","script","script-1",{"src":"/pixelup-runware-playground-site/_next/static/chunks/0s554sgdu5eov.js","async":true}]
+1f:["$","script","script-2",{"src":"/pixelup-runware-playground-site/_next/static/chunks/1t-9gtk0xbv9_.js","async":true}]
+20:["$","$L2c",null,{"children":["$","$26",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+2a:true
+a:300
+2d:null
+a:C
+29:0
+c:"$undefined"
+8:"$undefined"
+28:"$undefined"
+21:"$undefined"
